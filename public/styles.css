@@ -1,0 +1,13 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f4f7fb; color: #172033; }
+main { max-width: 760px; margin: 32px auto; padding: 24px; }
+h1 { margin-bottom: 4px; }
+.remit { color: #526173; margin-top: 0; }
+#messages { min-height: 260px; margin: 24px 0; }
+.message { padding: 12px 14px; margin: 10px 0; border-radius: 10px; white-space: pre-wrap; }
+.user { background: #dcecff; margin-left: 15%; }
+.assistant { background: white; border: 1px solid #dce2ea; margin-right: 15%; }
+.meta { display: block; color: #667085; font-size: 12px; margin-top: 8px; }
+form { display: grid; gap: 8px; }
+textarea { box-sizing: border-box; width: 100%; padding: 10px; font: inherit; }
+button { justify-self: start; border: 0; border-radius: 6px; background: #2357d5; color: white; padding: 10px 16px; }

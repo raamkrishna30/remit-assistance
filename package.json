@@ -1,0 +1,15 @@
+{
+  "name": "remit-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A remit-bounded support assistant with guardrails and an evaluation harness.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "eval": "node evaluation/run.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
